@@ -37,11 +37,10 @@
 <br>
 
 <p align="center">
-  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=eltobsjr&theme=pixel" alt="Top Languages" height="200" />
-  &nbsp;&nbsp;
-  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=eltobsjr&theme=pixel" alt="GitHub Stats" height="200" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=eltobsjr&theme=pixel" width="49%" alt="Coding RPG: seu personagem de programador em ação, com nível e XP" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=eltobsjr&type=treemap&shape=tall&theme=pixel" width="49%" alt="Treemap das linguagens mais usadas" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/eltobsjr/eltobsjr/output/github-contribution-grid-snake.svg" width="820" />
+  <img src="https://raw.githubusercontent.com/eltobsjr/eltobsjr/output/github-contribution-grid-snake.svg" width="98%" alt="Cobrinha 16-bit comendo o calendário de contribuições" />
 </p>
