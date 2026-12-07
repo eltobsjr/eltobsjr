@@ -34,14 +34,14 @@ jobs:
 
       - name: Convert snake to 16-bit
         run: |
-          node ghstats/design/gen/snake16.js dist/snake-original.svg dist/github-contribution-grid-snake.svg
-          rm dist/snake-original.svg
+          mkdir -p out
+          node ghstats/design/gen/snake16.js dist/snake-original.svg out/github-contribution-grid-snake.svg
 
       # Publica na branch "output"
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: out
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
