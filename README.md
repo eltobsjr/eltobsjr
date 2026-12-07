@@ -1,7 +1,7 @@
 <table width="100%">
   <tr>
     <td width="38%" align="center">
-      <img src="ascii-elto.gif" width="280" alt="ASCII art animation" />
+      <img src="tux-linux.gif" width="280" alt="Tux, o pinguim do Linux, programando em um notebook" />
     </td>
     <td width="62%" align="left" valign="middle">
       <h1>Hello world 👋</h1>
@@ -31,45 +31,15 @@
 <h3 align="center">🛠 Languages &amp; Tools</h3>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="32" title="Java" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="32" title="Spring" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="32" title="C++" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" title="Python" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" title="JavaScript" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" title="TypeScript" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="32" title="Dart" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="32" title="Flutter" />
-  <br><br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32" title="HTML5" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" title="CSS3" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="32" title="React" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="32" title="Next.js" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="32" title="Angular" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" title="PostgreSQL" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="32" title="Arduino" />
-  <img width="14" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="32" title="Raspberry Pi" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/stack?user=eltobsjr&items=java,spring,cplusplus,python,javascript,typescript,dart,flutter,html5,css3,react,nextjs,angular,postgresql,arduino,raspberrypi&marquee=1&theme=pixel&width=820" width="820" alt="Linguagens e ferramentas: Java, Spring, C++, Python, JavaScript, TypeScript, Dart, Flutter, HTML5, CSS3, React, Next.js, Angular, PostgreSQL, Arduino, Raspberry Pi" />
 </p>
 
 <br>
 
 <p align="center">
-  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=eltobsjr&theme=dark" alt="Top Languages" height="200" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/langs?user=eltobsjr&theme=pixel" alt="Top Languages" height="200" />
   &nbsp;&nbsp;
-  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=eltobsjr&theme=dark" alt="GitHub Stats" height="200" />
+  <img src="https://gh-stats-ruddy.vercel.app/api/rpg?user=eltobsjr&theme=pixel" alt="GitHub Stats" height="200" />
 </p>
 
 <p align="center">
